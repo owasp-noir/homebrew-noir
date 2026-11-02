@@ -5,8 +5,8 @@
 class Noir < Formula
   desc "Hunt every endpoint in your code, expose shadow apis, map the attack surface"
   homepage "https://github.com/owasp-noir/noir"
-  url "https://github.com/owasp-noir/noir/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "65a496b1240dd93d8c2b0c4fdb4c5c74d715f59934b4d6ea09451ca796a9c41e"
+  url "https://github.com/owasp-noir/noir/archive/refs/tags/v1.5.0.tar.gz"
+  sha256 "e927dabd0585bff1b4e040572e0ae59565c87fa86d239419aff623a34bceb757"
   license "MIT"
 
   depends_on "crystal"
@@ -15,6 +15,7 @@ class Noir < Formula
     system "shards install"
     system "shards build --release --no-debug --production"
     bin.install "bin/noir"
+    generate_completions_from_executable(bin/"noir", "completion")
   end
 
   test do
