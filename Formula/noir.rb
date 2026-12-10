@@ -5,8 +5,8 @@
 class Noir < Formula
   desc "Hunt every endpoint in your code, expose shadow apis, map the attack surface"
   homepage "https://github.com/owasp-noir/noir"
-  url "https://github.com/owasp-noir/noir/archive/refs/tags/v1.5.0.tar.gz"
-  sha256 "e927dabd0585bff1b4e040572e0ae59565c87fa86d239419aff623a34bceb757"
+  url "https://github.com/owasp-noir/noir/archive/refs/tags/v1.6.0.tar.gz"
+  sha256 "50df85aeb8d191e8bd76b92478e89bc25e3247c285421634530fdb3a7f594337"
   license "MIT"
 
   depends_on "crystal"
